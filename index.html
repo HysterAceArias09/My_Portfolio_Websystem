@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Hyster Ace P. Arias">
+  <title>Home | Hyster Ace P. Arias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="logo">HA<span>.</span></a>
+    <nav>
+        <a href="index.html" class="nav-btn active" aria-current="page">Home</a>
+        <a href="projects.html" class="nav-btn">Projects</a>
+        <a href="contact.html" class="nav-btn">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Hyster Ace <span class="gradient-text">P. Arias</span></h1>
+        <p class="lead">
+          I'm a 20-year-old student who enjoys turning ideas into websites.
+          I build with HTML, CSS and JavaScript, and I'm always learning
+          something new to make my work cleaner and better.
+        </p>
+        <div class="actions">
+          <a href="projects.html" class="btn primary">View my project</a>
+          <a href="contact.html" class="btn ghost">Hire me</a>
+        </div>
+      </div>
+
+      <div class="portrait">
+        <div class="photo">
+          <span>HA</span>
+          <!-- PROFILE PICTURE: images/profile.jpg -->
+          <img src="images/profile.jpg" alt="Hyster Ace P. Arias" onerror="this.remove()">
+        </div>
+        <div class="chip chip-top">&lt;/&gt; Web Developer</div>
+        <div class="chip chip-bottom"><i></i> Available for hire</div>
+      </div>
+    </section>
+
+    <section class="grid three">
+      <article class="card">
+        <h2>About me</h2>
+        <ul class="facts">
+          <li><span>Name</span><strong>Hyster Ace P. Arias</strong></li>
+          <li><span>Age</span><strong>20 yrs old</strong></li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Languages</h2>
+        <div class="tags"><span>English</span><span>Tagalog</span><span>Bisaya</span></div>
+      </article>
+      <article class="card">
+        <h2>Skills</h2>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Vercel</span></div>
+      </article>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year">2026</span> Hyster Ace P. Arias</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
